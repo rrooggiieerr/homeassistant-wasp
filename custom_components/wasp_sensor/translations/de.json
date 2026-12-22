@@ -1,0 +1,34 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Wasp in a Box",
+                "data": {
+                    "name": "Name",
+                    "wasp_sensors": "Wasp-Sensoren",
+                    "wasp_inv_sensors": "Invertierte Wasp-Sensoren",
+                    "box_sensors": "Box-Sensoren",
+                    "box_inv_sensors": "Invertierte Box-Sensoren",
+                    "timeout": "Zeitüberschreitung",
+                    "sensor_change_delay": "Verzögerung bei Sensoränderungen"
+                }
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Optionen für Wasp in a Box",
+                "data": {
+                    "wasp_sensors": "Wasp-Sensoren",
+                    "wasp_inv_sensors": "Invertierte Wasp-Sensoren",
+                    "box_sensors": "Box-Sensoren",
+                    "box_inv_sensors": "Invertierte Box-Sensoren",
+                    "timeout": "Zeitüberschreitung",
+                    "sensor_change_delay": "Verzögerung bei Sensoränderungen"
+                }
+            }
+        }
+    },
+    "binary_sensor": {}
+}
